@@ -3,7 +3,7 @@
 This plugin establishes a 'cascade' constraint property for validateable objects. If "cascade:true" is set on a nested object, the nested object's validate() method will be invoked and the results will be reported as part of the parent object's validation.
 
 To use this plugin, add the plugin to `BuildConfig.groovy`:
-```
+```groovy
      plugins {
          //CSC custom plugin for 'cascade' constraint
          compile ":cascade-validation:0.1.0"
@@ -11,7 +11,7 @@ To use this plugin, add the plugin to `BuildConfig.groovy`:
 ```
 
 Here is an example of a command object that uses the plugin:
-```
+```groovy
  @Validateable
  class PhoneNumber {
      long id
