@@ -6,7 +6,7 @@ To use this plugin, add the plugin to `BuildConfig.groovy`:
 ```groovy
      plugins {
          //CSC custom plugin for 'cascade' constraint
-         compile ":cascade-validation:0.1.1"
+         compile ":cascade-validation:0.1.2"
      }
 ```
 
